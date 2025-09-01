@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "565068972566",
+    "project_id": "weddding-f34a1",
+    "storage_bucket": "weddding-f34a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565068972566:android:9f9401182afb52a702ab37",
+        "android_client_info": {
+          "package_name": "com.example.wedding_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCojrOfKi8njJgFn_cWMJJIYMl0dL6n6qc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
